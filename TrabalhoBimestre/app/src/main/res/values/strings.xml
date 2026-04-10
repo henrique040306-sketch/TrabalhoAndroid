@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Trabalho do Bimestre</string>
+
+    <string name="titulo_tela1">Cadastro de Usuário</string>
+    <string name="label_nome">Nome:</string>
+    <string name="label_idade">Idade:</string>
+    <string name="label_endereco">Endereço:</string>
+    <string name="btn_salvar">SALVAR</string>
+
+    <string name="titulo_tela2">Confirmação de Dados</string>
+    <string name="pergunta_confirmacao">Seus dados estão corretos?</string>
+    <string name="btn_sim">Sim</string>
+    <string name="btn_nao">Não</string>
+    <string name="msg_sucesso">Cadastro salvo com sucesso!</string>
+
+    <string name="titulo_tela3">Sobre o Grupo</string>
+    <string name="dados_grupo">Integrantes:\nFulano - RA 123\nCiclano - RA 456\nCurso: Engenharia</string>
+</resources>
